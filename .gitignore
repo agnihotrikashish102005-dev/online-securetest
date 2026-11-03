@@ -1,0 +1,21 @@
+# .env
+# db.sqlite3
+# __pycache__/
+# *.pyc
+# venv/
+# .venv/
+# backend/staticfiles/
+# backend/media/
+# proctoring_service/models/
+# .pytest_cache/
+
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3
+staticfiles/
+media/
+.idea/
+.vscode/
