@@ -220,7 +220,7 @@ docker-compose up --build
 ![Result](docs/screenshots/06-result.jpeg)
 
 ### Hardware Security & Verification
-![Security](docs\screenshots\07-hardware-security-verification.jpeg)
+![Security](docs/screenshots/07-hardware-security-verification.jpeg)
 
 ## Documents
 - [Project Report](docs/Online_SecureTest_Report.pdf)
