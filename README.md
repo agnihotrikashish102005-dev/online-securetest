@@ -1,4 +1,4 @@
-# OmniProctor AI — Online Examination & AI Proctoring Suite
+# OnlineSecureTest AI — Online Examination & AI Proctoring Suite
 
 An enterprise-ready, dual-engine Online Examination and Automated AI Invigilation System. Built using **Django** (Core Backend, RBAC, Assessment Engine, Evaluation, Reporting) and **FastAPI** (Real-Time Microservice, WebSockets, OpenCV Computer Vision, Live Invigilator Broadcasting), coupled with a modern responsive frontend.
 
@@ -12,7 +12,7 @@ In online and remote examinations, academic integrity is compromised through una
 - **Candidate absence during examination**
 - **Unauthorized copying, pasting, and clipboard sharing**
 
-Manual invigilation for hundreds of concurrent candidates is impractical. **OmniProctor AI** provides continuous automated invigilation, behavioral tracking, real-time violation scoring, and live alerts for instructors.
+Manual invigilation for hundreds of concurrent candidates is impractical. **OnlineSecureTest AI** provides continuous automated invigilation, behavioral tracking, real-time violation scoring, and live alerts for instructors.
 
 ---
 
@@ -197,3 +197,31 @@ docker-compose up --build
 | **Admin** | `admin` | `admin123` | `admin@proctor.edu` |
 | **Teacher** | `teacher` | `teacher123` | `teacher@proctor.edu` |
 | **Student** | `student` | `student123` | `student@proctor.edu` |
+
+
+## Screenshots
+
+### Login
+![Login](docs/screenshots/01-login.jpeg)
+
+### Student Portal
+![Student Portal](docs/screenshots/02-student-portal.jpeg)
+
+### Pre-check
+![Pre-check](docs/screenshots/03-precheck.jpeg)
+
+### Teacher Dashboard
+![Teacher Dashboard](docs/screenshots/04-teacher-dashboard.jpeg)
+
+### Violation Audit Log
+![Violation Log](docs/screenshots/05-violation-log.jpeg)
+
+### Exam Result
+![Result](docs/screenshots/06-result.jpeg)
+
+### Hardware Security & Verification
+![Security](docs\screenshots\07-hardware-security-verification.jpeg)
+
+## Documents
+- [Project Report](docs/Online_SecureTest_Report.pdf)
+- [Presentation](docs/Online_SecureTest_Presentation.pdf)
